@@ -12,5 +12,29 @@ public class Conta {
     @Column()
     private Double saldo;
 
+    public Conta(Long id, Double saldo) {
+        this.id = id;
+        this.saldo = saldo;
+    }
 
+    public Conta(){}
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Double getSaldo() {
+        return saldo;
+    }
+
+    public void setSaldo(Double saldo) {
+        this.saldo = saldo;
+    }
+
+    @Version
+    private Long version;
 }
